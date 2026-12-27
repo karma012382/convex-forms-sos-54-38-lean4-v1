@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this work using the metadata below."
+type: software
+title: "Sums of Squares for Convex Quinary Quartics and Ternary Octics"
+version: "1.0.0"
+date-released: 2026-12-27
+authors:
+  - family-names: Kim
+    given-names: Kangsu
+    affiliation: "KΛRMA Research"
+    email: "KARMA082@proton.me"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+abstract: >-
+  Proofs that every convex quartic form in at most five real variables is a sum of squares of quadratic forms and that every convex ternary octic form is a sum of squares of quartic forms. The quartic theorem is formalized over the reals in Lean 4 with Mathlib. The octic theorem has a written proof, and Lean checks integer versions of five of its algebraic steps.
+license:
+  - MIT
+  - CC-BY-4.0

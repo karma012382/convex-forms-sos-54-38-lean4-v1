@@ -1,0 +1,16 @@
+name = "lean_octic38_core_axiom0"
+version = "1.0.0"
+defaultTargets = ["Octic"]
+
+[[lean_lib]]
+name = "Octic"
+roots = ["Octic.Pin"]
+globs = ["Octic.+"]
+
+[[lean_lib]]
+name = "ExactArithmetic"
+globs = ["ExactArithmetic.+"]
+
+[[lean_lib]]
+name = "Quartic"
+globs = ["Quartic.+"]
