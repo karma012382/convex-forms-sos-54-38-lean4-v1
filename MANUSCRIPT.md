@@ -2,9 +2,9 @@
 
 Kangsu Kim · KΛRMA Research · ORCID 0009-0003-3133-8151 · KARMA082@proton.me
 
-Version 1.0.0 · 2026-12-27
+Version 1.0.1 · 2026-12-28
 
-**Abstract.** We prove that every convex quartic form in at most five real variables is a sum of squares of quadratic forms and that every convex octic form in three real variables is a sum of squares of quartic forms. For a convex quartic F and a quadratic form q with q² ≤ F, the difference F − q²/295 is also a sum of squares. Writing (n, 2d) for the number of variables and the degree, these are the cases (5,4) and (3,8), which Mao and Wang (arXiv:2612.18636, Remark 6.2) list together with (4,6) as “the next unexplored low-dimensional cases”. The case (4,6) remains open. For quartics we normalize a polarization tensor and construct a Gram form that allows subtraction of a controlled square. For octics we interpolate a square root at one complex point and deform extreme Hankel rays to weighted evaluations on twelve or thirteen points.
+**Abstract.** We prove that every convex quartic form in at most five real variables is a sum of squares of quadratic forms and that every convex octic form in three real variables is a sum of squares of quartic forms. For a convex quartic F and a quadratic form q with q² ≤ F, the difference F − q²/295 is also a sum of squares. Writing (n, 2d) for the number of variables and the degree, these are the cases (5,4) and (3,8), which Mao and Wang (arXiv:2612.18636, Remark 6.2) list together with (4,6) as “the next unexplored low-dimensional cases”. The case (4,6) is proved in https://doi.org/10.5281/zenodo.25703147. For quartics we normalize a polarization tensor and construct a Gram form that allows subtraction of a controlled square. For octics we interpolate a square root at one complex point and deform extreme Hankel rays to weighted evaluations on twelve or thirteen points.
 
 ## 1. Two inclusions
 
@@ -18,7 +18,7 @@ In particular $F\in\Sigma_{n,4}$.
 
 **Theorem 2.** Every convex ternary octic belongs to $\Sigma_{3,8}$.
 
-Hilbert [9] proved that every nonnegative form in n variables of degree 2d is a sum of squares exactly when n ≤ 2, 2d = 2 or (n, 2d) = (3,4). Parrilo asked in 2007 whether every convex form is a sum of squares. Blekherman [10] proved that for each fixed degree 2d ≥ 4 there are convex forms in sufficiently many variables that are not, and Saunderson [7] constructed a convex quartic in 272 variables that is not. In low dimensions El Khadir [2] settled (4,4), and Zhu, Wei, Zou and Nie [8] and Mao and Wang [1] settled (3,6). Theorems 1 and 2 settle (5,4) and (3,8), two of the three cases listed in [1, Remark 6.2]. The distinct question of a sum of squares representation for the Hessian biform is studied in [6]. Our second proof uses the binary fourth-power cone of [5] and the viewpoint of positive Gorenstein ideals and extreme Hankel rays [3,4]. Lemma 5 gives a complete proof of a classification stated in [4], and Lemma 6 is the deformation needed for octics.
+Hilbert [9] proved that every nonnegative form in n variables of degree 2d is a sum of squares exactly when n ≤ 2, 2d = 2 or (n, 2d) = (3,4). Parrilo asked in 2007 whether every convex form is a sum of squares. Blekherman [10] proved that for each fixed degree 2d ≥ 4 there are convex forms in sufficiently many variables that are not, and Saunderson [7] constructed a convex quartic in 272 variables that is not. In low dimensions El Khadir [2] settled (4,4), and Zhu, Wei, Zou and Nie [8] and Mao and Wang [1] settled (3,6). Theorems 1 and 2 settle (5,4) and (3,8), two of the three cases listed in [1, Remark 6.2]. The third, (4,6), is settled in [11]. The distinct question of a sum of squares representation for the Hessian biform is studied in [6]. Our second proof uses the binary fourth-power cone of [5] and the viewpoint of positive Gorenstein ideals and extreme Hankel rays [3,4]. Lemma 5 gives a complete proof of a classification stated in [4], and Lemma 6 is the deformation needed for octics.
 
 We use a closure observation several times. On degree $d$ forms, real evaluations span the dual since a polynomial vanishing everywhere is zero. Choose a basis of evaluations and use its dual basis of forms to write Gram matrices. The trace of a positive semidefinite Gram matrix is the sum of the represented polynomial's values at those points. Thus for a convergent sequence in $\Sigma_{n,2d}$ the matrices are bounded and a subsequence converges to a positive semidefinite Gram matrix. This proves closedness.
 
@@ -251,7 +251,7 @@ Passing to the limit gives nonnegativity on every extreme ray. The trace-one sec
 
 For (5,4), Lean 4.35.0 with Mathlib v4.35.0 formalizes the full real theorem, including the margin 1/295. Lean 4.37.1 also formalizes the quartic integer inequality without Mathlib or axioms. The octic theorem is proved in Sections 4 to 8. Lean 4.37.1 checks integer versions of five algebraic steps of that proof, the three cases of Lemma 2, the superadditivity and the bound for (Re w)² in Lemma 4, and the curl identity of Section 7, without Mathlib or axioms.
 
-AI-assisted research disclosure: Large language models—GPT/Codex (OpenAI), Claude Opus (Anthropic), and Gemini (Google)—were used for proof exploration, exact-integer verification, Lean 4 formalization, and manuscript drafting and editing, with independent cross-verification by models from separate providers. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
+AI-assisted research disclosure: Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
 
 ## References
 
@@ -274,3 +274,5 @@ AI-assisted research disclosure: Large language models—GPT/Codex (OpenAI), Cla
 [9] D. Hilbert. Über die Darstellung definiter Formen als Summe von Formenquadraten. Math. Ann. 32 (1888), 342–350.
 
 [10] G. Blekherman. Convex Forms that are not Sums of Squares. arXiv:0910.0656 (2009).
+
+[11] K. Kim. Convex Quaternary Sextics Are Sums of Squares. KΛRMA Research, 2026. doi:10.5281/zenodo.25703147.

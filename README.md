@@ -2,19 +2,17 @@
 
 Kangsu Kim · KΛRMA Research · ORCID 0009-0003-3133-8151 · KARMA082@proton.me
 
-Version 1.0.0 · 2026-12-27
+Version 1.0.1 · 2026-12-28 · [Concept DOI](https://doi.org/10.5281/zenodo.25673474)
 
-We prove that every convex quartic form in at most five real variables is a sum of squares of quadratic forms and that every convex octic form in three real variables is a sum of squares of quartic forms. For a convex quartic F and a quadratic form q with q² ≤ F, the difference F − q²/295 is also a sum of squares. Writing (n, 2d) for the number of variables and the degree, these are the cases (5,4) and (3,8), which Mao and Wang (arXiv:2612.18636, Remark 6.2) list together with (4,6) as “the next unexplored low-dimensional cases”. The case (4,6) remains open. For quartics we normalize a polarization tensor and construct a Gram form that allows subtraction of a controlled square. For octics we interpolate a square root at one complex point and deform extreme Hankel rays to weighted evaluations on twelve or thirteen points.
+We prove that every convex quartic form in at most five real variables is a sum of squares of quadratic forms and that every convex octic form in three real variables is a sum of squares of quartic forms. For a convex quartic F and a quadratic form q with q² ≤ F, the difference F − q²/295 is also a sum of squares. Writing (n, 2d) for the number of variables and the degree, these are the cases (5,4) and (3,8), which Mao and Wang (arXiv:2612.18636, Remark 6.2) list together with (4,6) as “the next unexplored low-dimensional cases”. The case (4,6) is proved in https://doi.org/10.5281/zenodo.25703147. For quartics we normalize a polarization tensor and construct a Gram form that allows subtraction of a controlled square. For octics we interpolate a square root at one complex point and deform extreme Hankel rays to weighted evaluations on twelve or thirteen points.
 
 ## Proofs and verification
 
 For (5,4), Lean 4.35.0 with Mathlib v4.35.0 formalizes the full real theorem, including the margin 1/295. Lean 4.37.1 also formalizes the quartic integer inequality without Mathlib or axioms. The octic theorem is proved in Sections 4 to 8. Lean 4.37.1 checks integer versions of five algebraic steps of that proof, the three cases of Lemma 2, the superadditivity and the bound for (Re w)² in Lemma 4, and the curl identity of Section 7, without Mathlib or axioms.
 
-AI-assisted research disclosure: Large language models—GPT/Codex (OpenAI), Claude Opus (Anthropic), and Gemini (Google)—were used for proof exploration, exact-integer verification, Lean 4 formalization, and manuscript drafting and editing, with independent cross-verification by models from separate providers. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
+AI-assisted research disclosure: Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
 
 See the [PDF](MANUSCRIPT.pdf), the [Markdown manuscript](MANUSCRIPT.md) or its [LaTeX source](MANUSCRIPT.tex). Sections 2 and 3 prove Theorem 1. Sections 4 through 8 prove Theorem 2. Both include singular forms.
-
-The manuscript has not yet been peer reviewed.
 
 * In lean_quartic54_real the module ConvexQuartic54 proves convex_quartic_sos and convex_quartic_sub_sq_sos. Its 81 theorems and lemmas use only the standard axioms propext, Classical.choice and Quot.sound. The theorem core_fails_six shows that Lemma 1 stops at five variables: for F = |v|⁴ + 6|v|²|w|² + |w|⁴ with v, w in ℝ³ and A = diag(1,1,1,−1,−1,−1), the left side 118 T(A,A) + 29 T(I,A²) equals −132. For singular quartics, Lean uses induction on the number of variables by removing a zero direction, while Section 3 uses a limit.
 * In lean_quartic54_core_axiom0, Quartic.core_ineq_5 proves the inequality 118 T(A,A) + 29 T(I,A²) ≥ 0 of Lemma 1 for symmetric integer tensors T with T(x,x,y,y) ≥ 0 at all integer vectors x, y and for diagonal matrices A with entries ±a², a an integer. Quartic.best_integer_5 shows that 29 is the smallest integer that works with 118.
@@ -62,7 +60,7 @@ The two integer projects each include their arithmetic dependencies. The real pr
 
 ## Related work
 
-Hilbert [9] proved that every nonnegative form in n variables of degree 2d is a sum of squares exactly when n ≤ 2, 2d = 2 or (n, 2d) = (3,4). Parrilo asked in 2007 whether every convex form is a sum of squares. Blekherman [10] proved that for each fixed degree 2d ≥ 4 there are convex forms in sufficiently many variables that are not, and Saunderson [7] constructed a convex quartic in 272 variables that is not. In low dimensions El Khadir [2] settled (4,4), and Zhu, Wei, Zou and Nie [8] and Mao and Wang [1] settled (3,6). Theorems 1 and 2 settle (5,4) and (3,8), two of the three cases listed in [1, Remark 6.2].
+Hilbert [9] proved that every nonnegative form in n variables of degree 2d is a sum of squares exactly when n ≤ 2, 2d = 2 or (n, 2d) = (3,4). Parrilo asked in 2007 whether every convex form is a sum of squares. Blekherman [10] proved that for each fixed degree 2d ≥ 4 there are convex forms in sufficiently many variables that are not, and Saunderson [7] constructed a convex quartic in 272 variables that is not. In low dimensions El Khadir [2] settled (4,4), and Zhu, Wei, Zou and Nie [8] and Mao and Wang [1] settled (3,6). Theorems 1 and 2 settle (5,4) and (3,8), two of the three cases listed in [1, Remark 6.2]. The third, (4,6), is settled in [11].
 
 [1] Y. Mao and J. Wang. [Every Convex Ternary Sextic Is a Sum of Squares](https://arxiv.org/abs/2612.18636). arXiv:2612.18636
 
@@ -83,3 +81,5 @@ Hilbert [9] proved that every nonnegative form in n variables of degree 2d is a 
 [9] D. Hilbert. Über die Darstellung definiter Formen als Summe von Formenquadraten. Math. Ann. 32 (1888), 342–350.
 
 [10] G. Blekherman. Convex Forms that are not Sums of Squares. arXiv:0910.0656 (2009).
+
+[11] K. Kim. Convex Quaternary Sextics Are Sums of Squares. KΛRMA Research, 2026. doi:10.5281/zenodo.25703147.
