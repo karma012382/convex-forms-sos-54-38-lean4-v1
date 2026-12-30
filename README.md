@@ -2,7 +2,7 @@
 
 Kangsu Kim · KΛRMA Research · ORCID 0009-0003-3133-8151 · KARMA082@proton.me
 
-Version 1.0.1 · 2026-12-28 · [Concept DOI](https://doi.org/10.5281/zenodo.25673474)
+Version 1.0.2 · 2026-12-30 · [Concept DOI](https://doi.org/10.5281/zenodo.25673474)
 
 We prove that every convex quartic form in at most five real variables is a sum of squares of quadratic forms and that every convex octic form in three real variables is a sum of squares of quartic forms. For a convex quartic F and a quadratic form q with q² ≤ F, the difference F − q²/295 is also a sum of squares. Writing (n, 2d) for the number of variables and the degree, these are the cases (5,4) and (3,8), which Mao and Wang (arXiv:2612.18636, Remark 6.2) list together with (4,6) as “the next unexplored low-dimensional cases”. The case (4,6) is proved in https://doi.org/10.5281/zenodo.25703147. For quartics we normalize a polarization tensor and construct a Gram form that allows subtraction of a controlled square. For octics we interpolate a square root at one complex point and deform extreme Hankel rays to weighted evaluations on twelve or thirteen points.
 

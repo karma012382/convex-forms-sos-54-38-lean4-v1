@@ -77,8 +77,6 @@ def integrity():
             continue
         if path.is_symlink():
             return False
-        if rel.as_posix().startswith(".git/") or rel.as_posix() == ".gitattributes":
-            continue
         if path.is_file() and path != manifest:
             actual[rel.as_posix()] = sha256(path.read_bytes()).hexdigest()
     return bool(entries) and entries == actual
