@@ -83,3 +83,7 @@ Hilbert [9] proved that every nonnegative form in n variables of degree 2d is a 
 [10] G. Blekherman. Convex Forms that are not Sums of Squares. arXiv:0910.0656 (2009).
 
 [11] K. Kim. Convex Quaternary Sextics Are Sums of Squares. KΛRMA Research, 2026. doi:10.5281/zenodo.25703147.
+
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
